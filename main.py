@@ -1,7 +1,9 @@
-import module as helv
-helv.convert_to_titlecase('hello world')
+from exercice1 import Vehicule
+print(Vehicule)
 
+from exercice2 import Vehicule as Vehicule2
+print(Vehicule2)
 
-import platform
-x= dir(helv)
-print(x)
+from exercice3 import Rectangle
+print(Rectangle)
+
