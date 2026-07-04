@@ -7,3 +7,6 @@ print(Vehicule2)
 from exercice3 import Rectangle
 print(Rectangle)
 
+from exercice4 import Student
+from exercice5 import Product
+
